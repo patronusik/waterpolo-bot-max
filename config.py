@@ -1,28 +1,13 @@
 import os
 
-CHANNEL_ID = -69203049013402  # ← ID группы
 MAX_BOT_TOKEN = os.getenv("MAX_BOT_TOKEN") or os.getenv("MAX_TOKEN") or os.getenv("BOT_TOKEN")
 BOT_TOKEN = os.getenv("MAX_BOT_TOKEN") or os.getenv("MAX_TOKEN") or os.getenv("BOT_TOKEN")
 
 # --- ССЫЛКИ ---
-CHANNEL_URL = "https://max.ru/id3015081495_gos"
 SITE_URL = "https://ast-sshor.astr.sportsng.ru"
 APPEAL_URL = "https://pos.gosuslugi.ru/landing/"
 
 # --- ТЕКСТЫ ---
-TEXT_SUBSCRIBE = (
-    "Для того чтобы пользоваться разделами бота, необходимо подписаться на сообщество\n"
-    "СШОР по водному поло им. И. И. Гладилина в MAX.\n\n"
-    "Для этого нажмите «Открыть канал» или перейдите по ссылке:\n"
-    f"{CHANNEL_URL}\n\n"
-    "Затем вернитесь в чат-бот и нажмите «Я подписан»."
-)
-
-TEXT_NOT_SUBSCRIBED = (
-    "К сожалению, не нашли Вас в списке подписчиков! "
-    "Для работы с ботом необходимо подписаться на сообщество СШОР по водному поло."
-)
-
 TEXT_WELCOME = (
     "Добро пожаловать в чат-бот СШОР по водному поло им. И. И. Гладилина!\n\n"
     "Выберите нужную категорию:"
